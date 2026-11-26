@@ -353,6 +353,27 @@ nav {
   font-size: 0.97rem;
 }
 
+.carta-intro--con-pdf { margin-bottom: 1rem; }
+
+.carta-pdf {
+  text-align: center;
+  margin: 0 auto 3.5rem;
+  font-size: 0.97rem;
+}
+
+.carta-pdf__enlace {
+  color: var(--color-dorado);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.carta-pdf__enlace:hover { color: var(--color-dorado-suave); }
+
+.carta-pdf__enlace:focus-visible {
+  outline: 2px solid var(--color-dorado);
+  outline-offset: 3px;
+}
+
 .tabs {
   display: flex;
   justify-content: center;
