@@ -6,7 +6,7 @@ Secciones, en este orden: portada, Carta, Menú (primeros y segundos), Alérgeno
 
 ## Dónde vive
 
-- Repositorio santyx98/AlNorteRestaurante, público. GitHub Pages publica `main` con `.github/workflows/static.yml`, que quita antes los archivos de trabajo (`CLAUDE.md`, `docs`, `.claude`, `herramientas`). Todo lo demás que se suba se publica. Sube a `main` solo cuando el usuario lo pida.
+- Repositorio santyx98/AlNorteRestaurante, público. GitHub Pages publica `main` con `.github/workflows/static.yml`, que quita antes los archivos de trabajo (`CLAUDE.md`, `docs`, `.claude`, `herramientas`). Todo lo demás que se suba se publica. Se sube a `main` directamente, como dicen las normas comunes.
 - Toda la web está en `index.html` y `styles.css`, con imágenes y documentos en `assets`. El JavaScript está en línea al final de `index.html` (menú móvil, iconos de alérgenos y nombres de los platos en inglés).
 - `index.html` y `styles.css` se guardan con CRLF también en el repositorio. `.gitattributes` (`* -text`) evita cualquier conversión.
 - `.gitignore` excluye los `.docx`: la carta en Word se queda en la carpeta del ordenador como fuente de trabajo y no está en GitHub ni en las sesiones en la nube.
