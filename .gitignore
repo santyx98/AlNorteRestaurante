@@ -1,2 +1,5 @@
 # Documentos de trabajo que no se publican en la web
 *.docx
+
+# Las notas están en el repositorio privado webs-privado
+docs/notas.md

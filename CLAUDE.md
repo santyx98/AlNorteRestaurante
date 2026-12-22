@@ -20,5 +20,8 @@ Secciones, en este orden: portada, Carta, Menú (primeros y segundos), Alérgeno
 - Cada plato lleva sus alérgenos según los 14 grupos del Reglamento (UE) 1169/2011, con los iconos de `assets`. Si no tienes los alérgenos de un plato nuevo, pregúntalos. Nunca los supongas.
 - Precios con el euro detrás y coma decimal (12,50 €), alineados como en una carta impresa. La comprobación (`herramientas/datos.mjs`) lo revisa.
 
+## Notas
+
+Las notas (estado, decisiones y pendientes) están en `notas/al-norte.md` del repositorio privado santyx98/webs-privado, porque este es público. Donde las normas comunes dicen `docs/notas.md`, vale ese archivo. En el ordenador está en `C:\dev\webs-privado` (haz `git pull` antes de leerlo). En la nube, añade o clona ese repositorio. Léelas si la tarea depende de algo decidido o pendiente. Se cambian allí con ediciones puntuales y se suben a su `main` después de subir el cambio de la web. Si no tienes acceso, dilo y no crees otras notas aquí.
+
 @docs/normas-comunes.md
-@docs/notas.md
